@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T12:04:35.975273+00:00",
+  "generated_at": "2026-12-17T21:38:22.683118+00:00",
   "sites": [
     {
       "domain": "Grokipaedia.com",
-      "checked_at": "2026-12-17T12:04:20.882703+00:00",
+      "checked_at": "2026-12-17T21:38:00.540385+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 92,
+        "response_time_ms": 441,
         "final_url": "https://grokipaedia.com/",
         "error": null
       },
@@ -47,12 +47,12 @@
     },
     {
       "domain": "IntentBound.com",
-      "checked_at": "2026-12-17T12:04:21.167867+00:00",
+      "checked_at": "2026-12-17T21:38:00.867362+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 113,
+        "response_time_ms": 120,
         "final_url": "https://intentbound.com/",
         "error": null
       },
@@ -91,12 +91,12 @@
     },
     {
       "domain": "AIPayHQ.com",
-      "checked_at": "2026-12-17T12:04:24.287310+00:00",
+      "checked_at": "2026-12-17T21:38:07.064119+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 887,
+        "response_time_ms": 813,
         "final_url": "https://aipayhq.com/",
         "error": null
       },
@@ -140,12 +140,12 @@
     },
     {
       "domain": "Holidays.HK",
-      "checked_at": "2026-12-17T12:04:27.493513+00:00",
+      "checked_at": "2026-12-17T21:38:12.427642+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 280,
+        "response_time_ms": 506,
         "final_url": "https://holidays.hk/",
         "error": null
       },
@@ -165,8 +165,12 @@
       },
       "links": {
         "checked": 13,
-        "broken_count": 1,
+        "broken_count": 2,
         "broken": [
+          {
+            "url": "https://www.thepeak.com.hk/en",
+            "status_code": 403
+          },
           {
             "url": "https://c137.travelpayouts.com/click?shmarker=744930&promo_id=4110&source_type=customlink&type=click&custom_url=https%3A%2F%2Faffiliate.klook.com%2Fnetwork%2Fen-HK%2Fcity%2F2",
             "status_code": 403
@@ -184,12 +188,12 @@
     },
     {
       "domain": "RSIForge.com",
-      "checked_at": "2026-12-17T12:04:28.146410+00:00",
+      "checked_at": "2026-12-17T21:38:13.726277+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 93,
+        "response_time_ms": 382,
         "final_url": "https://rsiforge.com/",
         "error": null
       },
@@ -228,12 +232,12 @@
     },
     {
       "domain": "Weather.KE",
-      "checked_at": "2026-12-17T12:04:31.137905+00:00",
+      "checked_at": "2026-12-17T21:38:15.345221+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 1297,
+        "response_time_ms": 668,
         "final_url": "https://weather.ke/",
         "error": null
       },
@@ -267,12 +271,12 @@
     },
     {
       "domain": "ChiangmaiGolfCourses.com",
-      "checked_at": "2026-12-17T12:04:35.975176+00:00",
+      "checked_at": "2026-12-17T21:38:22.683029+00:00",
       "overall": "ok",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 462,
+        "response_time_ms": 733,
         "final_url": "https://chiangmaigolfcourses.com/",
         "error": null
       },

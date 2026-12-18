@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T21:38:22.683118+00:00",
+  "generated_at": "2026-12-18T03:11:12.455514+00:00",
   "sites": [
     {
       "domain": "Grokipaedia.com",
-      "checked_at": "2026-12-17T21:38:00.540385+00:00",
+      "checked_at": "2026-12-18T03:11:02.350480+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 441,
+        "response_time_ms": 83,
         "final_url": "https://grokipaedia.com/",
         "error": null
       },
@@ -47,12 +47,12 @@
     },
     {
       "domain": "IntentBound.com",
-      "checked_at": "2026-12-17T21:38:00.867362+00:00",
+      "checked_at": "2026-12-18T03:11:02.468371+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 120,
+        "response_time_ms": 72,
         "final_url": "https://intentbound.com/",
         "error": null
       },
@@ -91,12 +91,12 @@
     },
     {
       "domain": "AIPayHQ.com",
-      "checked_at": "2026-12-17T21:38:07.064119+00:00",
+      "checked_at": "2026-12-18T03:11:05.321577+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 813,
+        "response_time_ms": 1551,
         "final_url": "https://aipayhq.com/",
         "error": null
       },
@@ -112,7 +112,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-05-22T00:13:45+00:00",
-        "days_remaining": 155
+        "days_remaining": 154
       },
       "links": {
         "checked": 10,
@@ -140,12 +140,12 @@
     },
     {
       "domain": "Holidays.HK",
-      "checked_at": "2026-12-17T21:38:12.427642+00:00",
+      "checked_at": "2026-12-18T03:11:07.921431+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 506,
+        "response_time_ms": 60,
         "final_url": "https://holidays.hk/",
         "error": null
       },
@@ -165,12 +165,8 @@
       },
       "links": {
         "checked": 13,
-        "broken_count": 2,
+        "broken_count": 1,
         "broken": [
-          {
-            "url": "https://www.thepeak.com.hk/en",
-            "status_code": 403
-          },
           {
             "url": "https://c137.travelpayouts.com/click?shmarker=744930&promo_id=4110&source_type=customlink&type=click&custom_url=https%3A%2F%2Faffiliate.klook.com%2Fnetwork%2Fen-HK%2Fcity%2F2",
             "status_code": 403
@@ -188,12 +184,12 @@
     },
     {
       "domain": "RSIForge.com",
-      "checked_at": "2026-12-17T21:38:13.726277+00:00",
+      "checked_at": "2026-12-18T03:11:08.200593+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 382,
+        "response_time_ms": 52,
         "final_url": "https://rsiforge.com/",
         "error": null
       },
@@ -232,12 +228,12 @@
     },
     {
       "domain": "Weather.KE",
-      "checked_at": "2026-12-17T21:38:15.345221+00:00",
+      "checked_at": "2026-12-18T03:11:09.798297+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 668,
+        "response_time_ms": 443,
         "final_url": "https://weather.ke/",
         "error": null
       },
@@ -245,7 +241,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-02-01T03:07:42+00:00",
-        "days_remaining": 45,
+        "days_remaining": 44,
         "issuer": "Google Trust Services",
         "error": null
       },
@@ -271,12 +267,12 @@
     },
     {
       "domain": "ChiangmaiGolfCourses.com",
-      "checked_at": "2026-12-17T21:38:22.683029+00:00",
+      "checked_at": "2026-12-18T03:11:12.455421+00:00",
       "overall": "ok",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 733,
+        "response_time_ms": 795,
         "final_url": "https://chiangmaigolfcourses.com/",
         "error": null
       },

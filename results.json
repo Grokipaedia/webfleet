@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T03:53:31.330765+00:00",
+  "generated_at": "2026-12-28T15:06:14.608932+00:00",
   "sites": [
     {
       "domain": "Grokipaedia.com",
-      "checked_at": "2026-12-28T03:53:11.812559+00:00",
+      "checked_at": "2026-12-28T15:05:58.026504+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 288,
+        "response_time_ms": 184,
         "final_url": "https://grokipaedia.com/",
         "error": null
       },
@@ -16,7 +16,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-02-06T11:42:01+00:00",
-        "days_remaining": 40,
+        "days_remaining": 39,
         "issuer": "Let's Encrypt",
         "error": null
       },
@@ -24,7 +24,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-10-05T08:07:09+00:00",
-        "days_remaining": 281
+        "days_remaining": 280
       },
       "links": {
         "checked": 15,
@@ -47,12 +47,12 @@
     },
     {
       "domain": "IntentBound.com",
-      "checked_at": "2026-12-28T03:53:12.235323+00:00",
+      "checked_at": "2026-12-28T15:05:58.392997+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 190,
+        "response_time_ms": 182,
         "final_url": "https://intentbound.com/",
         "error": null
       },
@@ -68,7 +68,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-01-22T04:21:56+00:00",
-        "days_remaining": 25
+        "days_remaining": 24
       },
       "links": {
         "checked": 0,
@@ -91,12 +91,12 @@
     },
     {
       "domain": "AIPayHQ.com",
-      "checked_at": "2026-12-28T03:53:18.607575+00:00",
+      "checked_at": "2026-12-28T15:06:03.054988+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 770,
+        "response_time_ms": 2129,
         "final_url": "https://aipayhq.com/",
         "error": null
       },
@@ -104,7 +104,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-03-06T11:43:20+00:00",
-        "days_remaining": 68,
+        "days_remaining": 67,
         "issuer": "Let's Encrypt",
         "error": null
       },
@@ -140,12 +140,12 @@
     },
     {
       "domain": "Holidays.HK",
-      "checked_at": "2026-12-28T03:53:23.712939+00:00",
+      "checked_at": "2026-12-28T15:06:07.085824+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 300,
+        "response_time_ms": 327,
         "final_url": "https://holidays.hk/",
         "error": null
       },
@@ -153,7 +153,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-03-07T11:42:54+00:00",
-        "days_remaining": 69,
+        "days_remaining": 68,
         "issuer": "Let's Encrypt",
         "error": null
       },
@@ -184,12 +184,12 @@
     },
     {
       "domain": "RSIForge.com",
-      "checked_at": "2026-12-28T03:53:24.870542+00:00",
+      "checked_at": "2026-12-28T15:06:07.879825+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 273,
+        "response_time_ms": 201,
         "final_url": "https://rsiforge.com/",
         "error": null
       },
@@ -197,7 +197,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-03-06T11:43:30+00:00",
-        "days_remaining": 68,
+        "days_remaining": 67,
         "issuer": "Let's Encrypt",
         "error": null
       },
@@ -205,7 +205,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-05-20T07:21:02+00:00",
-        "days_remaining": 143
+        "days_remaining": 142
       },
       "links": {
         "checked": 2,
@@ -228,12 +228,12 @@
     },
     {
       "domain": "Weather.KE",
-      "checked_at": "2026-12-28T03:53:27.007346+00:00",
+      "checked_at": "2026-12-28T15:06:10.577625+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 401,
+        "response_time_ms": 790,
         "final_url": "https://weather.ke/",
         "error": null
       },
@@ -249,7 +249,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-11-23T11:19:16+00:00",
-        "days_remaining": 330
+        "days_remaining": 329
       },
       "links": {
         "checked": 0,
@@ -267,12 +267,12 @@
     },
     {
       "domain": "ChiangmaiGolfCourses.com",
-      "checked_at": "2026-12-28T03:53:31.330652+00:00",
+      "checked_at": "2026-12-28T15:06:14.608840+00:00",
       "overall": "ok",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 395,
+        "response_time_ms": 892,
         "final_url": "https://chiangmaigolfcourses.com/",
         "error": null
       },
@@ -280,7 +280,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-03-09T11:42:09+00:00",
-        "days_remaining": 71,
+        "days_remaining": 70,
         "issuer": "Let's Encrypt",
         "error": null
       },
@@ -288,7 +288,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-11-25T10:24:07+00:00",
-        "days_remaining": 332
+        "days_remaining": 331
       },
       "links": {
         "checked": 12,

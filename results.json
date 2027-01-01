@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T22:57:15.133646+00:00",
+  "generated_at": "2027-01-01T04:38:11.206776+00:00",
   "sites": [
     {
       "domain": "Grokipaedia.com",
-      "checked_at": "2026-12-31T22:56:51.324886+00:00",
+      "checked_at": "2027-01-01T04:37:51.615928+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 286,
+        "response_time_ms": 325,
         "final_url": "https://grokipaedia.com/",
         "error": null
       },
@@ -47,12 +47,12 @@
     },
     {
       "domain": "IntentBound.com",
-      "checked_at": "2026-12-31T22:56:51.610874+00:00",
+      "checked_at": "2027-01-01T04:37:51.849566+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 96,
+        "response_time_ms": 84,
         "final_url": "https://intentbound.com/",
         "error": null
       },
@@ -60,7 +60,7 @@
         "ok": true,
         "issue_type": null,
         "expires": "2027-02-10T03:29:33+00:00",
-        "days_remaining": 40,
+        "days_remaining": 39,
         "issuer": "Google Trust Services",
         "error": null
       },
@@ -68,7 +68,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-01-22T04:21:56+00:00",
-        "days_remaining": 21
+        "days_remaining": 20
       },
       "links": {
         "checked": 0,
@@ -91,12 +91,12 @@
     },
     {
       "domain": "AIPayHQ.com",
-      "checked_at": "2026-12-31T22:56:57.989657+00:00",
+      "checked_at": "2027-01-01T04:37:58.156652+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 746,
+        "response_time_ms": 814,
         "final_url": "https://aipayhq.com/",
         "error": null
       },
@@ -112,7 +112,7 @@
         "checked": true,
         "reason": null,
         "expires": "2027-05-22T00:13:45+00:00",
-        "days_remaining": 141
+        "days_remaining": 140
       },
       "links": {
         "checked": 10,
@@ -140,12 +140,12 @@
     },
     {
       "domain": "Holidays.HK",
-      "checked_at": "2026-12-31T22:57:03.544548+00:00",
+      "checked_at": "2027-01-01T04:38:03.188135+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 284,
+        "response_time_ms": 352,
         "final_url": "https://holidays.hk/",
         "error": null
       },
@@ -184,12 +184,12 @@
     },
     {
       "domain": "RSIForge.com",
-      "checked_at": "2026-12-31T22:57:04.783800+00:00",
+      "checked_at": "2027-01-01T04:38:04.468449+00:00",
       "overall": "warn",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 284,
+        "response_time_ms": 330,
         "final_url": "https://rsiforge.com/",
         "error": null
       },
@@ -228,20 +228,20 @@
     },
     {
       "domain": "Weather.KE",
-      "checked_at": "2026-12-31T22:57:07.954033+00:00",
+      "checked_at": "2027-01-01T04:38:06.602545+00:00",
       "overall": "bad",
       "http": {
         "ok": false,
         "status_code": 403,
-        "response_time_ms": 1185,
+        "response_time_ms": 536,
         "final_url": "https://weather.ke/",
         "error": null
       },
       "ssl": {
         "ok": true,
         "issue_type": null,
-        "expires": "2027-02-01T03:07:42+00:00",
-        "days_remaining": 31,
+        "expires": "2027-04-01T03:30:30+00:00",
+        "days_remaining": 89,
         "issuer": "Google Trust Services",
         "error": null
       },
@@ -267,12 +267,12 @@
     },
     {
       "domain": "ChiangmaiGolfCourses.com",
-      "checked_at": "2026-12-31T22:57:15.133537+00:00",
+      "checked_at": "2027-01-01T04:38:11.206664+00:00",
       "overall": "ok",
       "http": {
         "ok": true,
         "status_code": 200,
-        "response_time_ms": 841,
+        "response_time_ms": 448,
         "final_url": "https://chiangmaigolfcourses.com/",
         "error": null
       },
